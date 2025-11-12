@@ -1,0 +1,151 @@
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #1A1A2E; 
+    padding: 0;
+    margin: 0;
+    margin-top: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: hidden;
+    color: #EAEAEA; 
+}
+
+aside {
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+}
+
+main {
+    min-width: 80vw;
+    margin-left: 16%;
+}
+
+h1, h2, h3, h4, .btn-primary {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 36;
+    padding: 16px;
+    color: #EAEAEA; 
+}
+
+.nav-list {
+    background-color: #0c0c16;
+    list-style-type: none;
+    width: 300px;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+}
+
+.nav-list li:hover {
+    background-color: #1b1b31;
+}
+
+.nav-list li a {
+    height: 50px;
+    align-items: center;
+    justify-items: center;
+    display: flex;
+}
+
+.material-symbols-outlined {
+    margin: 12px;
+}
+
+a,
+a:link,
+a:visited {
+    color: #EAEAEA;
+    text-decoration: none; 
+}
+
+a:hover {
+    color: #0F3460;
+}
+
+.card {
+    background-color: rgb(24, 30, 32);
+    padding: 20px;
+    margin: 20px auto;
+    border: 2mm solid rgb(40, 45, 92);
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    color: #333333; 
+    text-align: center;
+    align-items: center;
+}
+
+.home {
+    width: 700px;
+    height: 700px;
+}
+
+.divider {
+    background-color: white;
+    height: 1px;
+    width: 100vw;
+    margin: 16px;
+}
+
+.pfp {
+    width: 300px;
+    height: 300px;
+    margin: 8px;
+    border: 1mm solid rgb(40, 45, 92);
+    border-radius: 100px;
+}
+
+.description {
+    font-size: large;
+    color: white;
+    text-align: start;
+}
+
+.project-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.project-list li div {
+    display: flex;
+    transition: transform 0.5s ease;
+    margin: 32px;
+}
+
+.project-list li div img {
+    margin: 16px;
+}
+
+.project-list li div:hover {
+    transform: scale(1.05);
+}
+
+.row {
+    display: flex;
+}
+
+.education-card {
+    width: 500px;
+    height: 800px;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+}
+
+.skills-list li {
+    font-size: 20px;
+}
+
+.contact {
+    width: 300px;
+    height: 200px;
+    margin: 24px;
+    transition: transform 0.5s ease;
+}
+
+.contact:hover {
+    transform: scale(1.07);
+}
